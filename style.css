@@ -1176,6 +1176,8 @@ html.ready .reveal {
 .publication-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-top: 28px; }
 #more-projects .card-top { gap: 12px; }
 #more-projects .card-kind { text-align: right; }
+#cyberverse { scroll-margin-top: 88px; }
+#cyberverse .card-open { color: var(--accent); font-weight: 600; }
 
 @media (max-width: 600px) {
   .hero-status { max-width: 100%; white-space: normal; line-height: 1.5; border-radius: 16px; }
